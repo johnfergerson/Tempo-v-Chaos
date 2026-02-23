@@ -1,2 +1,2 @@
 # Tempo-v-Chaos
-Gamified Gym Goals
+Gamified Fitness Goals
